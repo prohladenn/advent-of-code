@@ -4,7 +4,7 @@ import prohladenn.vko._template.Inputs.InputLines;
 
 import java.util.Scanner;
 
-public class DayN extends AbstractDay<InputLines> {
+class DayN extends AbstractDay<InputLines> {
 
     static void main() {
         new DayN().run();

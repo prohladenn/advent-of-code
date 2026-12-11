@@ -17,7 +17,9 @@ public final class Inputs {
 
     public record InputLines(List<String> lines) {
         public static InputLines fromSc(Scanner sc) {
-            return new InputLines(sc.tokens().toList());
+            var lines = new ArrayList<String>();
+            while (sc.hasNextLine()) lines.add(sc.nextLine());
+            return new InputLines(lines);
         }
     }
 
